@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MongoApi", "MongoApi\MongoApi.csproj", "{6A051CAF-B5FB-48E7-86B6-1B0F9F414364}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6A051CAF-B5FB-48E7-86B6-1B0F9F414364}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A051CAF-B5FB-48E7-86B6-1B0F9F414364}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A051CAF-B5FB-48E7-86B6-1B0F9F414364}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A051CAF-B5FB-48E7-86B6-1B0F9F414364}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C2E2B2E8-02AB-41B8-A666-A56C8E760F54}
+	EndGlobalSection
+EndGlobal
